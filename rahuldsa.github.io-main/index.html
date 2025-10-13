@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rahul Gupta - Full Stack Developer Portfolio"
+    />
+    <meta
+      name="keywords"
+      content="Full Stack Developer, Backend Developer, AI Enthusiast, Portfolio"
+    />
+    <meta name="author" content="Rahul Gupta" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rahuldsa.github.io/" />
+    <meta property="og:title" content="Rahul Gupta - Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full Stack Developer Portfolio showcasing projects, skills, and experience"
+    />
+    <meta property="og:image" content="./images/portfolio-3d.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://rahuldsa.github.io/" />
+    <meta
+      property="twitter:title"
+      content="Rahul Gupta - Full Stack Developer"
+    />
+    <meta
+      property="twitter:description"
+      content="Full Stack Developer Portfolio showcasing projects, skills, and experience"
+    />
+    <meta property="twitter:image" content="./images/portfolio-3d.png" />
+
+    <title>Rahul Gupta - Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Main CSS -->
+    <link rel="preload" href="index.css" as="style" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body class="no-js">
+    <!-- Dark Mode Toggle -->
+    <button
+      id="dark-mode-toggle"
+      class="dark-mode-toggle"
+      aria-label="Toggle dark mode"
+      tabindex="0"
+    >
+      <i class="fas fa-moon" aria-hidden="true"></i>
+    </button>
+
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+      <div class="container">
+        <nav class="nav" role="navigation" aria-label="Main Navigation">
+          <a href="#home" class="logo" aria-label="Rahul Gupta Home"
+            >Rahul<span>Gupta</span></a
+          >
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="#home" class="nav-link" tabindex="0">Home</a></li>
+            <li><a href="#about" class="nav-link" tabindex="0">About</a></li>
+            <li>
+              <a href="#projects" class="nav-link" tabindex="0">Projects</a>
+            </li>
+            <li>
+              <a href="#experience" class="nav-link" tabindex="0">Experience</a>
+            </li>
+            <li><a href="#skills" class="nav-link" tabindex="0">Skills</a></li>
+            <li>
+              <a href="#contact" class="nav-link" tabindex="0">Contact</a>
+            </li>
+            <li>
+              <a
+                href="./pdf/Rahul-Gupta-Resume..pdf"
+                class="btn btn-primary"
+                target="_blank"
+                download="Rahul-Gupta-Resume.pdf"
+                tabindex="0"
+                aria-label="Download Resume"
+              >
+                Resume
+              </a>
+            </li>
+          </ul>
+          <div class="hamburger" aria-label="Open navigation menu" tabindex="0">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Hero Section">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1
+              class="hero-title"
+              style="font-family: 'Poppins', Inter, sans-serif"
+            >
+              Rahul Gupta
+            </h1>
+            <h2 class="hero-subtitle" aria-live="polite">
+              <span id="typed-text"></span>
+              <span class="typed-cursor" aria-hidden="true">|</span>
+            </h2>
+            <p class="hero-description">
+              I build scalable, efficient web applications with modern
+              technologies. Passionate about creating seamless user experiences
+              through clean code and innovative solutions.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary" tabindex="0"
+                >View My Work</a
+              >
+              <a href="#contact" class="btn btn-secondary" tabindex="0"
+                >Get In Touch</a
+              >
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="animated-bg" aria-hidden="true">
+              <div class="shape shape-1"></div>
+              <div class="shape shape-2"></div>
+              <div class="shape shape-3"></div>
+            </div>
+            <div class="profile-img-container">
+              <img
+                src="./images/resume.jpg"
+                alt="Rahul Gupta profile photo"
+                class="profile-img"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" aria-label="About Me">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Hello! I'm Rahul, a passionate Full Stack Developer with expertise
+              in building robust backend systems and scalable web applications.
+              With over 1200 hours of hands-on experience, I've developed a deep
+              understanding of modern web technologies.
+            </p>
+            <p>
+              My journey in web development began with a curiosity to understand
+              how things work, which has evolved into a passion for creating
+              elegant solutions to complex problems. I specialize in JavaScript
+              ecosystems, particularly Node.js, Express, and MongoDB.
+            </p>
+            <p>
+              When I'm not coding, you can find me exploring emerging
+              technologies, contributing to open-source projects, or sharing
+              knowledge with the developer community.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <h3>1200+</h3>
+                <p>Hours of Coding</p>
+              </div>
+              <div class="stat-item">
+                <h3>20+</h3>
+                <p>Projects Completed</p>
+              </div>
+              <div class="stat-item">
+                <h3>5+</h3>
+                <p>Technologies Mastered</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-skills">
+            <h3>Key Skills</h3>
+            <div class="skills-grid">
+              <div class="skill-card" tabindex="0">
+                <i class="fab fa-node-js" aria-hidden="true"></i>
+                <span>Node.js</span>
+              </div>
+              <div class="skill-card" tabindex="0">
+                <i class="fab fa-js" aria-hidden="true"></i>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-card" tabindex="0">
+                <i class="fab fa-html5" aria-hidden="true"></i>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-card" tabindex="0">
+                <i class="fab fa-css3-alt" aria-hidden="true"></i>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-card" tabindex="0">
+                <i class="fas fa-database" aria-hidden="true"></i>
+                <span>MongoDB</span>
+              </div>
+              <div class="skill-card" tabindex="0">
+                <i class="fas fa-server" aria-hidden="true"></i>
+                <span>Express.js</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects" aria-label="Projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">My Projects</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card" tabindex="0">
+            <div class="project-image">
+              <img
+                src="./images/fitnessblender_portfolio.png"
+                alt="Screenshot of Fitness Blender Clone project"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Fitness Blender Clone</h3>
+              <p class="project-description">
+                A full-featured fitness platform allowing users to choose
+                workout routines, diet plans, and other tools to reach their
+                fitness goals.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/rajkumar-cmd/Two-Punch-Fitness-Website"
+                  target="_blank"
+                  class="btn btn-small"
+                >
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a
+                  href="https://roaring-babka-046f3e.netlify.app/"
+                  target="_blank"
+                  class="btn btn-small btn-secondary"
+                >
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" tabindex="0">
+            <div class="project-image">
+              <img
+                src="./images/flipkart_portfolio.png"
+                alt="Screenshot of Flipkart Clone project"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Flipkart Clone</h3>
+              <p class="project-description">
+                A comprehensive e-commerce platform offering a wide range of
+                products with full shopping cart functionality and user
+                authentication.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/rahuldsa/-gentle-spark-3788/tree/fp06_414_day-1"
+                  target="_blank"
+                  class="btn btn-small"
+                >
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a
+                  href="https://zesty-stroopwafel-3a5b82.netlify.app/"
+                  target="_blank"
+                  class="btn btn-small btn-secondary"
+                >
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" tabindex="0">
+            <div class="project-image">
+              <img
+                src="./images/bigbasket_portfolio.png"
+                alt="Screenshot of Big Basket Clone project"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Big Basket Clone</h3>
+              <p class="project-description">
+                An online grocery store platform offering fresh fruits,
+                vegetables, and everyday food needs with a seamless shopping
+                experience.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/chetandabli/creepy-territory-8528"
+                  target="_blank"
+                  class="btn btn-small"
+                >
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a
+                  href="https://lucent-valkyrie-3c86fc.netlify.app/"
+                  target="_blank"
+                  class="btn btn-small btn-secondary"
+                >
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card" tabindex="0">
+            <div class="project-image">
+              <img
+                src="./images/chatApp.png"
+                alt="Screenshot of Chat Point project"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Chat Point</h3>
+              <p class="project-description">
+                A real-time chat application allowing users to communicate with
+                each other through text-based messages with a clean, modern
+                interface.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/ShradhaVastrakar/responsible-stomach-8778"
+                  target="_blank"
+                  class="btn btn-small"
+                >
+                  <i class="fab fa-github"></i> Code
+                </a>
+                <a
+                  href="https://fantastic-granita-d72f98.netlify.app/"
+                  target="_blank"
+                  class="btn btn-small btn-secondary"
+                >
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section
+      id="experience"
+      class="experience"
+      aria-label="Experience and Education"
+    >
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Experience & Education</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Full Stack Web Development Course</h3>
+              <p class="timeline-subtitle">Masai School</p>
+              <p class="timeline-date">2022 - 2023</p>
+              <p class="timeline-description">
+                Completed intensive full-time course covering modern web
+                development technologies including HTML, CSS, JavaScript,
+                Node.js, Express, MongoDB, and React.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Backend Development Projects</h3>
+              <p class="timeline-subtitle">
+                Self-taught & Collaborative Projects
+              </p>
+              <p class="timeline-date">2022 - Present</p>
+              <p class="timeline-description">
+                Developed multiple backend systems using Node.js and Express
+                with MongoDB databases. Created RESTful APIs and implemented
+                authentication systems.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Frontend Development</h3>
+              <p class="timeline-subtitle">Personal & Professional Projects</p>
+              <p class="timeline-date">2021 - Present</p>
+              <p class="timeline-description">
+                Built responsive, accessible websites and web applications using
+                modern HTML, CSS, and JavaScript. Implemented modern UI/UX
+                principles.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills" aria-label="Skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">My Skills</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="skills-content">
+          <div class="skills-category">
+            <h3>Frontend</h3>
+            <div class="skills-list">
+              <div class="skill">
+                <div class="skill-info">
+                  <span>HTML5</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="95%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill-info">
+                  <span>CSS3</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill-info">
+                  <span>JavaScript</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <h3>Backend</h3>
+            <div class="skills-list">
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Node.js</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Express.js</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill-info">
+                  <span>MongoDB</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <h3>Tools & Others</h3>
+            <div class="skills-list">
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Git & GitHub</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill-info">
+                  <span>RESTful APIs</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Problem Solving</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" aria-label="Contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Let's Talk</h3>
+            <p>
+              I'm currently available for freelance work or full-time positions.
+              Feel free to reach out if you want to collaborate or just say hi!
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h4>Location</h4>
+                  <p>Faridabad, Haryana, India</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h4>Email</h4>
+                  <p>rahulgupta26692@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <h4>Phone</h4>
+                  <p>+91 8851669905</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://www.linkedin.com/in/rahulgupta011/"
+                target="_blank"
+                class="social-link"
+                aria-label="LinkedIn"
+                tabindex="0"
+              >
+                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://github.com/rahuldsa"
+                target="_blank"
+                class="social-link"
+                aria-label="GitHub"
+                tabindex="0"
+              >
+                <i class="fab fa-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="mailto:rahulgupta26692@gmail.com"
+                class="social-link"
+                aria-label="Email"
+                tabindex="0"
+              >
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                  aria-required="true"
+                  aria-label="Your Name"
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                  aria-required="true"
+                  aria-label="Your Email"
+                  autocomplete="email"
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Subject"
+                  required
+                  aria-required="true"
+                  aria-label="Subject"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Your Message"
+                  rows="5"
+                  required
+                  aria-required="true"
+                  aria-label="Your Message"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-primary"
+                aria-label="Send Message"
+              >
+                Send Message
+              </button>
+              <div
+                id="form-message"
+                role="alert"
+                aria-live="polite"
+                style="margin-top: 10px"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <a href="#home" class="logo" aria-label="Rahul Gupta Home"
+              >Rahul<span>Gupta</span></a
+            >
+          </div>
+          <div class="footer-links">
+            <a href="#home" tabindex="0">Home</a>
+            <a href="#about" tabindex="0">About</a>
+            <a href="#projects" tabindex="0">Projects</a>
+            <a href="#contact" tabindex="0">Contact</a>
+          </div>
+          <div class="footer-social">
+            <a
+              href="https://www.linkedin.com/in/rahulgupta011/"
+              target="_blank"
+              aria-label="LinkedIn"
+              tabindex="0"
+            >
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a
+              href="https://github.com/rahuldsa"
+              target="_blank"
+              aria-label="GitHub"
+              tabindex="0"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i>
+            </a>
+            <a
+              href="mailto:rahulgupta26692@gmail.com"
+              aria-label="Email"
+              tabindex="0"
+            >
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Rahul Gupta. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button
+      id="scrollToTop"
+      class="scroll-to-top"
+      aria-label="Scroll to top"
+      tabindex="0"
+    >
+      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="index.js" defer></script>
+  </body>
+</html>
+<!--
+For project documentation, see README.md in the root directory.
+-->
