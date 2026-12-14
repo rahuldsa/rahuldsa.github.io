@@ -1,8 +1,20 @@
 {
+  "name": "rahul-gupta-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
   "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "cypress:run": "cypress run",
-    "cypress:open": "cypress open",
-    "start": ""
+    "cypress:open": "cypress open"
   },
-  "dependencies": {}
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.2"
+  }
 }
