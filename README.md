@@ -15,3 +15,6 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+GitHub Pages is deployed from the Vite production build by `.github/workflows/deploy.yml`.
+In repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
